@@ -1,0 +1,16 @@
+venv\Scripts\activate
+python main.py
+
+--- Авторизация ---
+
+По умолчанию авторизация включена (HELPDESK_AUTH_ENABLED=1).
+Чтобы выключить:
+
+$env:HELPDESK_AUTH_ENABLED="0"
+python .\main.py
+
+Тестовый обход авторизации:
+  - задать HELPDESK_TEST_AUTH_CODE в .env (12 символов, буквы+цифры)
+  - команда в боте: /testauth ВАШ_КОД
+
+/logout — сброс подтверждённой почты (выйти из авторизации)

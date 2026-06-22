@@ -1,0 +1,29 @@
+﻿# Виртуальное окружение
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Базы данных (содержат данные пользователей)
+app/database.db
+app/fsm_storage.db
+*.db
+
+# Переменные окружения (содержат секреты)
+.env
+smtp.env
+*.env
+
+# Корпоративные документы (замените своими)
+files/
+
+# Внутренняя документация
+Obsidian_Docs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
